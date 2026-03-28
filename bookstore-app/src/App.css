@@ -1,0 +1,14 @@
+button {
+    border: 1px solid black;
+    background-color: rgb(221, 218, 218);
+    border-radius: 5px;
+
+}
+
+button:hover {
+    background-color: lightpink;
+}
+
+.book-style {}
+
+.app {}
